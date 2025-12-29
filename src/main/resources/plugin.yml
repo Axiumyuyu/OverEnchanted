@@ -1,0 +1,6 @@
+name: OverEnchanted
+version: '1.0.0'
+main: me.axiumyu.overEnchanted.OverEnchantedPlugin
+api-version: '1.21'
+libraries:
+  - 'org.jetbrains.kotlin:kotlin-stdlib:2.2.21'

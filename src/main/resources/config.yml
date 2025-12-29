@@ -1,0 +1,45 @@
+# 控制超限魔法核心的掉落
+
+# 战利品箱子默认掉落概率，每个箱子最多掉落一个，没有配置则默认所有战利品表都存在该概率掉落
+default: 0.2
+
+# 控制生物的掉落,不在该列表中的生物不会掉落
+entities:
+  EVOKER: 0.75
+  VEX: 0.6
+  VINDICATOR: 0.5
+  ILLUSIONER: 0.9
+  WITCH: 0.3
+  PILLAGER: 0.2
+
+# 控制超限魔法核心的掉落概率
+loottable-ratelist:
+  'minecraft:chest/ancient_city': 0.4
+
+materials:
+  rare:
+    - DRAGON_EGG
+    - DRAGON_HEAD
+    - HEART_OF_THE_SEA
+    - NETHER_STAR
+
+  common:
+    - DIAMOND_BLOCK
+    - EMERALD_BLOCK
+    - GOLD_BLOCK
+    - IRON_BLOCK
+    - COPPER_BLOCK
+    - AMETHYST_SHARD
+    - ECHO_SHARD
+    - QUARTZ
+    - OBSIDIAN
+    - CRYING_OBSIDIAN
+    - GHAST_TEAR
+    - BLAZE_ROD
+    - AMETHYST_CLUSTER
+    - NETHERITE_SCRAP
+    - BREEZE_ROD
+    - SKELETON_SKULL
+    - SHULKER_SHELL
+    - TURTLE_SCUTE
+    - DRAGON_BREATH
